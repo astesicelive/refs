@@ -24,15 +24,9 @@ let p5x = {
     },
     
     'p5x': {
-      'makoto': {
-        'names': {
-          'jp': [],
-          'en': [],
-        },
-        'sources': {
-          'jp': [],
-          'en': [],
-        },
+      'names': {
+        'names': [],
+        'sources': [],
       },
       'lufel': {
         'names': {
