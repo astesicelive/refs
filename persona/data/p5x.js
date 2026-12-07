@@ -3,28 +3,44 @@ let p5x = {
     'p3': {
       'makoto': {
         'names': {
-          'jp': [],
-          'en': [],
+          'jp': [
+            '理'
+          ],
+          'en': [
+            'Makoto'
+          ],
         },
         'sources': {
-          'jp': [],
-          'en': [],
+          'jp': [
+            'バトンタッチ'
+          ],
+          'en': [
+            'Baton Pass'
+          ],
         },
       },
       'yukari': {
         'names': {
-          'jp': [],
-          'en': [],
+          'jp': [
+            'ゆかり'
+          ],
+          'en': [
+            'Yukari'
+          ],
         },
         'sources': {
-          'jp': [],
-          'en': [],
+          'jp': [
+            'バトンタッチ'
+          ],
+          'en': [
+            'Baton Pass'
+          ],
         },
       },
     },
     
     'p5x': {
-      'names': {
+      'nagisa': {
         'names': [],
         'sources': [],
       },
