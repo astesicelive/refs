@@ -77,3 +77,8 @@ tr:first-child th:first-of-type {
   background-color: #2d4565;
   color: #fff;
 }
+
+table.jp .en, table.en .jp {
+  display: none;
+}
+
