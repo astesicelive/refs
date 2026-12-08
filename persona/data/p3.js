@@ -1,6 +1,5 @@
 let p3 = {
   'makoto_p3': {
-    // persona 3
     'makoto_p3': {
       'names': [
         '僕'
@@ -9,6 +8,9 @@ let p3 = {
         '月光まばゆき人工島 - 2人のペルソナ使い'
       ],
     },
+    // persona 1
+    // persona 2
+    // persona 3
     'yukari': {
       'names': {
         'jp': [
@@ -49,7 +51,6 @@ let p3 = {
   },
   
   'yukari': {
-    // persona 3
     'yukari': {
       'names': [
         '私'
@@ -58,6 +59,9 @@ let p3 = {
         '月光まばゆき人工島 - 2人のペルソナ使い'
       ],
     },
+    // persona 1
+    // persona 2
+    // persona 3
     'makoto_p3': {
       'names': {
         'jp': [
