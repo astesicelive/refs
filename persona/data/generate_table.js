@@ -21,7 +21,6 @@ character_order.forEach((speaker) => {
   
   character_order.forEach((target) => {
     let cur_txt = '';
-    console.log(game[speaker]);
     try {
       if (speaker == target) {
         cur_txt = game[speaker][speaker][target].names[0] || '';
