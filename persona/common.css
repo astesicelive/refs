@@ -31,7 +31,16 @@ tr:first-child th:first-of-type {
 }
 
 .container {
-  padding: 16px 8px;
+  padding: 16px 20px;
+  border: 2px dashed black;
+  border-radius: 12px;
+  margin: 16px;
+  background: #aec9c94f;
+}
+
+.container .header {
+  text-transform: uppercase;
+  font-weight: bold;
 }
 
 .buttons {
@@ -39,6 +48,8 @@ tr:first-child th:first-of-type {
   grid-auto-flow: column;
   grid-auto-columns: 14%;
   text-align: center;
+  grid-column-gap: 15px;
+  padding-left: 30px;
 }
 
 .buttons.lang {
