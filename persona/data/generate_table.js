@@ -15,7 +15,7 @@ table_container.appendChild(first_row);
 character_order.forEach((speaker) => {
   let row = document.createElement('tr');
   let current = document.createElement('th');
-  let label = document.createTextNode(speaker);
+  let label = document.createTextNode(full_name[speaker].jp);
   current.appendChild(label);
   row.appendChild(current);
   
@@ -25,7 +25,7 @@ character_order.forEach((speaker) => {
     if (speaker == target) {
       cur_txt = game[speaker][speaker][target].names[0] || '';
     } else {
-      cur_txt = game[speaker][speaker][target].names.en[0] || '';
+      cur_txt = game[speaker][speaker][target].names.jp[0] || '';
     };
     let cur_cell = document.createElement('td');
     cur_cell.appendChild(document.createTextNode(cur_txt));
