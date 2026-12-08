@@ -18,86 +18,86 @@ let info = {
   'makoto_p3': {
     'field': p3,
     'name': {
-      jp: '結城 理',
-      en: 'Yuuki Makoto',
+      jp: ['結城 理'],
+      en: ['Yuuki Makoto'],
     },
   },
   'kotone_p3': {
     'field': p3,
     'name': {
-      jp: '汐見 琴音',
-      en: 'Shiomi Kotone',
+      jp: ['汐見 琴音'],
+      en: ['Shiomi Kotone'],
     },
   },
   'yukari': {
     'field': p3,
     'name': {
-      jp: '岳羽 ゆかり',
-      en: 'Takeba Yukari',
+      jp: ['岳羽 ゆかり'],
+      en: ['Takeba Yukari'],
     },
   },
   'junpei': {
     'field': p3,
     'name': {
-      jp: '伊織 順平',
-      en: 'Iori Junpei',
+      jp: ['伊織 順平'],
+      en: ['Iori Junpei'],
     },
   },
   'mitsuru': {
     'field': p3,
     'name': {
-      jp: '桐条 美鶴',
-      en: 'Kirijo Mitsuru',
+      jp: ['桐条 美鶴'],
+      en: ['Kirijo Mitsuru'],
     },
   },
   'akihiko': {
     'field': p3,
     'name': {
-      jp: '真田 明彦',
-      en: 'Sanada Akihiko',
+      jp: ['真田 明彦'],
+      en: ['Sanada Akihiko'],
     },
   },
   // persona 5 x
   'nagisa': {
     'field': p5x,
     'name': {
-      jp: '上城 渚 / ワンダー',
-      en: 'Kamishiro Nagisa / Wonder',
+      jp: ['上城 渚', 'ワンダー'],
+      en: ['Kamishiro Nagisa', 'Wonder'],
     },
   },
   'lufel': {
     'field': p5x,
     'name': {
-      jp: 'ルフェル / キャトル',
-      en: 'Lufel / Cattle',
+      jp: ['ルフェル', 'キャトル'],
+      en: ['Lufel', 'Cattle'],
     },
   },
   'motoha': {
     'field': p5x,
     'name': {
-      jp: '新井 素羽 / クローザー',
-      en: 'Arai Motoha / Closer',
+      jp: ['新井 素羽', 'クローザー'],
+      en: ['Arai Motoha', 'Closer'],
     },
   },
   'shun': {
     'field': p5x,
     'name': {
-      jp: '加納 駿 / ソイ',
-      en: 'Kanou Shun / Soy',
+      jp: ['加納 駿', 'ソイ'],
+      en: ['Kanou Shun', 'Soy'],
     },
   },
   'riko': {
     'field': p5x,
     'name': {
-      jp: '多祢村 理子 / ウィンド',
-      en: 'Tanemura Riko / Wind',
+      jp: ['多祢村 理子', 'ウィンド'],
+      en: ['Tanemura Riko', 'Wind'],
     },
   },
   'shoki': {
     'field': p5x,
     'name': {
-      jp: '池波 星輝 / ルーチェ',
-      en: 'Ikenami Shouki / Luce',
+      jp: ['池波 星輝', 'ルーチェ'],
+      en: ['Ikenami Shouki', 'Luce'],
     },
   },
 };
