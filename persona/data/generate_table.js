@@ -22,10 +22,14 @@ character_order.forEach((speaker) => {
   character_order.forEach((target) => {
     let cur_txt = '';
     console.log(game[speaker]);
-    if (speaker == target) {
-      cur_txt = game[speaker][speaker][target].names[0] || '';
-    } else {
-      cur_txt = game[speaker][speaker][target].names.jp[0] || '';
+    try {
+      if (speaker == target) {
+        cur_txt = game[speaker][speaker][target].names[0] || '';
+      } else {
+        cur_txt = game[speaker][speaker][target].names.jp[0] || '';
+      };
+    } catch (e) {
+      console.error(e);
     };
     let cur_cell = document.createElement('td');
     cur_cell.appendChild(document.createTextNode(cur_txt));
