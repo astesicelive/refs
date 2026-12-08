@@ -15,18 +15,20 @@ window.addEventListener("DOMContentLoaded", function() {
     document.querySelector(`#en__button`).classList.remove(`active`);
   };
   
-  let btn = document.querySelectorAll(`.language`);
-  btn.addEventListener("click", function () {
-    document.querySelector(`#jp__button`).classList.toggle(`active`);
-    document.querySelector(`#en__button`).classList.toggle(`active`);
-    document.querySelector(`.tabl`).classList.toggle(`en`);
-    document.querySelector(`.tabl`).classList.toggle(`jp`);
-    
-    let cur = document.querySelector(`.active`).getAttribute(`id`);
-    if (/en/.test(cur)) {
-      localStorage.setItem(`lang`, `en`);
-    } else {
-      localStorage.setItem(`lang`, `jp`);
-    };
+  let button = document.querySelectorAll(`.language`);
+  button.forEach((btn) => {
+    btn.addEventListener("click", function () {
+      document.querySelector(`#jp__button`).classList.toggle(`active`);
+      document.querySelector(`#en__button`).classList.toggle(`active`);
+      document.querySelector(`.tabl`).classList.toggle(`en`);
+      document.querySelector(`.tabl`).classList.toggle(`jp`);
+      
+      let cur = document.querySelector(`.active`).getAttribute(`id`);
+      if (/en/.test(cur)) {
+        localStorage.setItem(`lang`, `en`);
+      } else {
+        localStorage.setItem(`lang`, `jp`);
+      };
+    });
   });
 });
