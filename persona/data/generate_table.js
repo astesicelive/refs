@@ -58,7 +58,7 @@ character_order.forEach((speaker) => {
       };
       for (let i = 0; i < list.length; i++) {
         cur_cell.appendChild(document.createTextNode(`${list[i] || ''}`));
-        if (i != list.length) {
+        if (i + 1 < list.length) {
           cur_cell.appendChild(document.createElement('br'));
         };
       };
