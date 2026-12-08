@@ -18,8 +18,9 @@ character_order.forEach((speaker) => {
   let label = document.createTextNode(speaker);
   current.appendChild(label);
   character_order.forEach((target) => {
+    let cur_txt = '';
     if (speaker == target) {
-      //
+      cur_txt = game[speaker].speaker.target.names;
     } else {
       //
     };
