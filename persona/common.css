@@ -6,3 +6,10 @@ th {
   padding: 8px 0;
   background-color: #c6e295;
 }
+
+tr:first-child th {
+  background-color: #abcccd;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
