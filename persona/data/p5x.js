@@ -1,5 +1,11 @@
 let p5x = {
   'nagisa': {
+    'nagisa': {
+      'names': [],
+      'sources': [],
+    },
+    // persona 1
+    // persona 2
     // persona 3
     'makoto_p3': {
       'names': {
@@ -115,11 +121,6 @@ let p5x = {
       },
     },
     // persona 5 x
-    'nagisa': {
-      'names': [],
-      'sources': [],
-    },
-    //
     'lufel': {
       'names': {
         'jp': [],
