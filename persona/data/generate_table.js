@@ -23,18 +23,27 @@ character_order.forEach((speaker) => {
   
   character_order.forEach((target) => {
     let cur_txt = '';
+    let cur_cell = document.createElement('td');
     try {
       let sel = chara['field'][speaker][target].names;
-      if (speaker == target) {
-        cur_txt = sel.join('<br>') || '';
+      let list = sel;
+      if (speaker != target) {
+        list = sel.jp;
+      };
+      if (list.length > 1) {
+        for (let i = 0; i < list.length; i++) {
+          cur_cell.appendChild(document.createTextNode(list[i]));
+          if (i != list.length) {
+            cur_cell.appendChild(document.createElement('br'));
+          };
+        };
       } else {
-        cur_txt = sel.jp.join('<br>') || '';
+        cur_cell.appendChild(document.createTextNode(list[0]));
       };
     } catch (e) {
       console.error(e);
+      cur_cell.appendChild(document.createTextNode(''));
     };
-    let cur_cell = document.createElement('td');
-    cur_cell.appendChild(document.createTextNode(cur_txt));
     
     row.appendChild(cur_cell);
   });
