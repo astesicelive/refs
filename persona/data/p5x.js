@@ -120,6 +120,8 @@ let p5x = {
         ],
       },
     },
+    // persona 4
+    // persona 5
     // persona 5 x
     'lufel': {
       'names': {
