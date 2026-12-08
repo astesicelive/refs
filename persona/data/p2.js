@@ -72,8 +72,8 @@ let p2 = {
     //
   },
   
-  'lisa': {
-    'lisa': {
+  'maya': {
+    'maya': {
       'names': [
         ''
       ],
