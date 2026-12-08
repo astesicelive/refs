@@ -5,9 +5,14 @@ let first_row_cell = document.createElement('th');
 first_row.appendChild(first_row_cell);
 
 character_order.forEach((cur) => {
-  let txt = document.createTextNode(info[cur].name.jp);
   let th = document.createElement('th');
-  th.appendChild(txt);
+  let list = info[cur].name.jp;
+  for (let i = 0; i < list.length; i++) {
+    th.appendChild(document.createTextNode(list[i]));
+    if (i != list.length) {
+      th.appendChild(document.createElement('br'));
+    };
+  };
   first_row.appendChild(th);
 });
 table_container.appendChild(first_row);
