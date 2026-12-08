@@ -17,6 +17,8 @@ character_order.forEach((speaker) => {
   let current = document.createElement('th');
   let label = document.createTextNode(speaker);
   current.appendChild(label);
+  row.appendChild(current);
+  
   character_order.forEach((target) => {
     let cur_txt = '';
     console.log(game[speaker]);
@@ -28,9 +30,10 @@ character_order.forEach((speaker) => {
     let cur_cell = document.createElement('td');
     cur_cell.appendChild(document.createTextNode(cur_txt));
     
-    current.appendChild(cur_cell);
+    row.appendChild(cur_cell);
   });
-  table_container.appendChild(current);
+  
+  table_container.appendChild(row);
 });
 
 document.body.appendChild(table_container);
