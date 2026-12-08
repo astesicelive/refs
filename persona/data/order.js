@@ -87,6 +87,36 @@ let info = {
       en: ['Sanada Akihiko'],
     },
   },
+  // persona 4
+  'yu': {
+    'field': p4,
+    'name': {
+      jp: ['鳴上 悠'],
+      en: ['Narukami Yu'],
+    },
+  },
+  'yosuke': {
+    'field': p4,
+    'name': {
+      jp: ['花村 陽介'],
+      en: ['Hanamura Yosuke'],
+    },
+  },
+  // persona 5
+  'ren': {
+    'field': p5,
+    'name': {
+      jp: ['雨宮 蓮', '(ジョーカー)'],
+      en: ['Amamiya Ren', '(Joker)'],
+    },
+  },
+  'morgana': {
+    'field': p5,
+    'name': {
+      jp: ['モルガナ', '(モナ)'],
+      en: ['Morgana', '(Mona)'],
+    },
+  },
   // persona 5 x
   'nagisa': {
     'field': p5x,
