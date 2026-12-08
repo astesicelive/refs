@@ -14,6 +14,7 @@ table_container.appendChild(first_row);
 
 character_order.forEach((speaker) => {
   let chara = info[speaker];
+  let t = chara[field];
   console.log(chara);
   
   let row = document.createElement('tr');
