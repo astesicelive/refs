@@ -30,11 +30,19 @@ tr:first-child th:first-of-type {
   overflow-x: scroll;
 }
 
+.container {
+  padding: 16px 8px;
+}
+
 .buttons {
   display: grid;
   grid-auto-flow: column;
-  grid-auto-columns: 30%;
+  grid-auto-columns: 14%;
   text-align: center;
+}
+
+.buttons.lang {
+  grid-auto-columns: 30%;
 }
 
 .buttons .button {
