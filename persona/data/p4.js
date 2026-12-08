@@ -8,6 +8,8 @@ let p4 = {
         ''
       ],
     },
+    // persona 1
+    // persona 2
     // persona 3
     'makoto_p3': {
       'names': {
@@ -27,6 +29,7 @@ let p4 = {
         ],
       },
     },
+    //
     'yukari': {
       'names': {
         'jp': [
@@ -65,24 +68,7 @@ let p4 = {
       },
     },
     // persona 5 x
-    'nagisa': {
-      'names': {
-        'jp': [
-          '渚'
-        ],
-        'en': [
-          'Nagisa'
-        ],
-      },
-      'sources': {
-        'jp': [
-          '月光まばゆき人工島 - 2人のペルソナ使い'
-        ],
-        'en': [
-          'Luminous Island - '
-        ],
-      },
-    },
+    //
   },
   
   'yosuke': {
@@ -98,39 +84,22 @@ let p4 = {
     'makoto_p3': {
       'names': {
         'jp': [
-          '結城君'
+          ''
         ],
         'en': [
-          'Yuuki-kun'
+          ''
         ],
       },
       'sources': {
         'jp': [
-          '月光まばゆき人工島 - 2人のペルソナ使い'
+          ''
         ],
         'en': [
-          'Luminous Island - '
+          ''
         ],
       },
     },
     // persona 5 x
-    'nagisa': {
-      'names': {
-        'jp': [
-          ''
-        ],
-        'en': [
-          ''
-        ],
-      },
-      'sources': {
-        'jp': [
-          ''
-        ],
-        'en': [
-          ''
-        ],
-      },
-    },
+    //
   },
 }
