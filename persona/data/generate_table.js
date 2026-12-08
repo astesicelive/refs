@@ -26,7 +26,7 @@ character_order.forEach((speaker) => {
       cur_txt = game[speaker][speaker][target].names.en[0] || '';
     };
     let cur_cell = document.createElement('td');
-    cur_cell.appendChild(cur_txt);
+    cur_cell.appendChild(document.createTextNode(cur_txt));
     
     current.appendChild(cur_cell);
   });
