@@ -5,7 +5,7 @@ let character_order = [
 ];
 
 let game = {
-  'makoto_p3': 'p3',
-  'yukari': 'p3',
-  'nagisa': 'p5x',
+  'makoto_p3': p3,
+  'yukari': p3,
+  'nagisa': p5x,
 };
