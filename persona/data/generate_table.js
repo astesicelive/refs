@@ -11,6 +11,7 @@ character_order.forEach((cur) => {
   let th = document.createElement('th');
   ['jp','en'].forEach((lang) => {
     let div = document.createElement('div');
+    div.setAttribute('class', lang);
     let list = info[cur].name[lang];
     for (let i = 0; i < list.length; i++) {
       div.appendChild(document.createTextNode(list[i]));
