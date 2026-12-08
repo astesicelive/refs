@@ -19,6 +19,24 @@ let p5x = {
         ],
       },
     },
+    'kotone_p3': {
+      'names': {
+        'jp': [
+          '琴音'
+        ],
+        'en': [
+          'Kotone'
+        ],
+      },
+      'sources': {
+        'jp': [
+          'バトンタッチ'
+        ],
+        'en': [
+          'Baton Pass'
+        ],
+      },
+    },
     'yukari': {
       'names': {
         'jp': [
@@ -26,6 +44,60 @@ let p5x = {
         ],
         'en': [
           'Yukari'
+        ],
+      },
+      'sources': {
+        'jp': [
+          'バトンタッチ'
+        ],
+        'en': [
+          'Baton Pass'
+        ],
+      },
+    },
+    'junpei': {
+      'names': {
+        'jp': [
+          '順平'
+        ],
+        'en': [
+          'Junpei'
+        ],
+      },
+      'sources': {
+        'jp': [
+          'バトンタッチ'
+        ],
+        'en': [
+          'Baton Pass'
+        ],
+      },
+    },
+    'mitsuru': {
+      'names': {
+        'jp': [
+          '桐条先輩'
+        ],
+        'en': [
+          'Kirijo-senpai'
+        ],
+      },
+      'sources': {
+        'jp': [
+          'バトンタッチ'
+        ],
+        'en': [
+          'Baton Pass'
+        ],
+      },
+    },
+    'akihiko': {
+      'names': {
+        'jp': [
+          '真田先輩'
+        ],
+        'en': [
+          'Sanada-senpai'
         ],
       },
       'sources': {
