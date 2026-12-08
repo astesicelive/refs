@@ -1,0 +1,107 @@
+let p1 = {
+  'naoya': {
+    'naoya': {
+      'names': [
+        ''
+      ],
+      'sources': [
+        ''
+      ],
+    },
+    // persona 1
+    // persona 2
+    // persona 3
+    'makoto_p3': {
+      'names': {
+        'jp': [
+          ''
+        ],
+        'en': [
+          ''
+        ],
+      },
+      'sources': {
+        'jp': [
+          ''
+        ],
+        'en': [
+          ''
+        ],
+      },
+    },
+    //
+    'yukari': {
+      'names': {
+        'jp': [
+          ''
+        ],
+        'en': [
+          ''
+        ],
+      },
+      'sources': {
+        'jp': [
+          ''
+        ],
+        'en': [
+          ''
+        ],
+      },
+    },
+    // persona 4
+    'yosuke': {
+      'names': {
+        'jp': [
+          ''
+        ],
+        'en': [
+          ''
+        ],
+      },
+      'sources': {
+        'jp': [
+          ''
+        ],
+        'en': [
+          ''
+        ],
+      },
+    },
+    // persona 5 x
+    //
+  },
+  
+  'kei': {
+    'kei': {
+      'names': [
+        ''
+      ],
+      'sources': [
+        ''
+      ],
+    },
+    // persona 1
+    // persona 2
+    // persona 3
+    'makoto_p3': {
+      'names': {
+        'jp': [
+          ''
+        ],
+        'en': [
+          ''
+        ],
+      },
+      'sources': {
+        'jp': [
+          ''
+        ],
+        'en': [
+          ''
+        ],
+      },
+    },
+    // persona 5 x
+    //
+  },
+}
