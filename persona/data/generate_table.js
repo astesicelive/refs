@@ -20,9 +20,9 @@ character_order.forEach((speaker) => {
   character_order.forEach((target) => {
     let cur_txt = '';
     if (speaker == target) {
-      cur_txt = game[speaker].speaker.target.names;
+      cur_txt = game[speaker].speaker.target.names[0];
     } else {
-      //
+      cur_txt = game[speaker].speaker.target.names.en[0];
     };
   });
 });
