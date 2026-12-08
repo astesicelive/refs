@@ -5,7 +5,7 @@ let first_row_cell = document.createElement('th');
 first_row.appendChild(first_row_cell);
 
 character_order.forEach((name) => {
-  let txt = document.createTextNode(name);
+  let txt = document.createTextNode(full_name[name].jp);
   let th = document.createElement('th');
   th.appendChild(txt);
   first_row.appendChild(th);
