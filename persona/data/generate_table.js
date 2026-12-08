@@ -24,10 +24,11 @@ character_order.forEach((speaker) => {
   character_order.forEach((target) => {
     let cur_txt = '';
     try {
+      let sel = chara['field'][speaker][target].names;
       if (speaker == target) {
-        cur_txt = chara['field'][speaker][target].names[0] || '';
+        cur_txt = sel[0] || '';
       } else {
-        cur_txt = chara['field'][speaker][target].names.jp[0] || '';
+        cur_txt = sel.jp[0] || '';
       };
     } catch (e) {
       console.error(e);
