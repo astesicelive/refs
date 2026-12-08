@@ -1,3 +1,5 @@
+let div_el = document.createElement('div');
+
 let table_container = document.createElement('table');
 
 let first_row = document.createElement('tr');
@@ -57,4 +59,5 @@ character_order.forEach((speaker) => {
   table_container.appendChild(row);
 });
 
-document.body.appendChild(table_container);
+div_el.appendChild(table_container);
+document.body.appendChild(div_el);
