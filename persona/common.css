@@ -13,3 +13,14 @@ tr:first-child th {
   top: 0;
   z-index: 1;
 }
+
+th:first-of-type {
+  position: sticky;
+  left: 0;
+  z-index: 10;
+  overflow: visible;
+}
+
+tr:first-child th:first-of-type {
+  z-index: 11;
+}
