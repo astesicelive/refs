@@ -25,3 +25,7 @@ tr:first-child th:first-of-type {
   z-index: 11;
   background-color: #a9a9a9;
 }
+
+.tabl {
+  overflow-x: scroll;
+}
