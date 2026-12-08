@@ -67,6 +67,7 @@ let p4 = {
         ],
       },
     },
+    // persona 5
     // persona 5 x
     //
   },
@@ -102,6 +103,7 @@ let p4 = {
       },
     },
     // persona 4
+    // persona 5
     // persona 5 x
     //
   },
