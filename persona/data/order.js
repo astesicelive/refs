@@ -61,43 +61,43 @@ let info = {
   'nagisa': {
     'field': p5x,
     'name': {
-      jp: ['上城 渚', 'ワンダー'],
-      en: ['Kamishiro Nagisa', 'Wonder'],
+      jp: ['上城 渚', '(ワンダー)'],
+      en: ['Kamishiro Nagisa', '(Wonder)'],
     },
   },
   'lufel': {
     'field': p5x,
     'name': {
-      jp: ['ルフェル', 'キャトル'],
-      en: ['Lufel', 'Cattle'],
+      jp: ['ルフェル', '(キャトル)'],
+      en: ['Lufel', '(Cattle)'],
     },
   },
   'motoha': {
     'field': p5x,
     'name': {
-      jp: ['新井 素羽', 'クローザー'],
-      en: ['Arai Motoha', 'Closer'],
+      jp: ['新井 素羽', '(クローザー)'],
+      en: ['Arai Motoha', '(Closer)'],
     },
   },
   'shun': {
     'field': p5x,
     'name': {
-      jp: ['加納 駿', 'ソイ'],
-      en: ['Kanou Shun', 'Soy'],
+      jp: ['加納 駿', '(ソイ)'],
+      en: ['Kanou Shun', '(Soy)'],
     },
   },
   'riko': {
     'field': p5x,
     'name': {
-      jp: ['多祢村 理子', 'ウィンド'],
-      en: ['Tanemura Riko', 'Wind'],
+      jp: ['多祢村 理子', '(ウィンド)'],
+      en: ['Tanemura Riko', '(Wind)'],
     },
   },
   'shoki': {
     'field': p5x,
     'name': {
-      jp: ['池波 星輝', 'ルーチェ'],
-      en: ['Ikenami Shouki', 'Luce'],
+      jp: ['池波 星輝', '(ルーチェ)'],
+      en: ['Ikenami Shouki', '(Luce)'],
     },
   },
 };
