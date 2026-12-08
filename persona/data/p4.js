@@ -80,6 +80,8 @@ let p4 = {
         ''
       ],
     },
+    // persona 1
+    // persona 2
     // persona 3
     'makoto_p3': {
       'names': {
@@ -99,6 +101,7 @@ let p4 = {
         ],
       },
     },
+    // persona 4
     // persona 5 x
     //
   },
