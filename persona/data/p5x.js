@@ -19,6 +19,7 @@ let p5x = {
         ],
       },
     },
+    //
     'kotone_p3': {
       'names': {
         'jp': [
@@ -37,6 +38,7 @@ let p5x = {
         ],
       },
     },
+    //
     'yukari': {
       'names': {
         'jp': [
@@ -55,6 +57,7 @@ let p5x = {
         ],
       },
     },
+    //
     'junpei': {
       'names': {
         'jp': [
@@ -73,6 +76,7 @@ let p5x = {
         ],
       },
     },
+    //
     'mitsuru': {
       'names': {
         'jp': [
@@ -91,6 +95,7 @@ let p5x = {
         ],
       },
     },
+    //
     'akihiko': {
       'names': {
         'jp': [
@@ -114,6 +119,7 @@ let p5x = {
       'names': [],
       'sources': [],
     },
+    //
     'lufel': {
       'names': {
         'jp': [],
@@ -124,5 +130,62 @@ let p5x = {
         'en': [],
       },
     },
+    //
+    'motoha': {
+      'names': {
+        'jp': [
+          '素羽',
+          'クローザー'
+        ],
+        'en': [
+          'Motoha',
+          'Closer'
+        ],
+      },
+      'sources': {
+        'jp': [
+          '白球が弧を描く日 - 第1話',
+          'バトンタッチ'
+        ],
+        'en': [
+          '',
+          'Baton Pass'
+        ],
+      },
+    },
+    //
+    'shun': {
+      'names': {
+        'jp': [],
+        'en': [],
+      },
+      'sources': {
+        'jp': [],
+        'en': [],
+      },
+    },
+    //
+    'riko': {
+      'names': {
+        'jp': [],
+        'en': [],
+      },
+      'sources': {
+        'jp': [],
+        'en': [],
+      },
+    },
+    //
+    'shoki': {
+      'names': {
+        'jp': [],
+        'en': [],
+      },
+      'sources': {
+        'jp': [],
+        'en': [],
+      },
+    },
+    //
   },
 }
