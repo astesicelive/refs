@@ -1,4 +1,5 @@
 let div_el = document.createElement('div');
+div_el.setAttribute('class', 'tabl');
 
 let table_container = document.createElement('table');
 
