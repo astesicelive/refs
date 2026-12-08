@@ -14,6 +14,36 @@ let character_order = [
 ];
 
 let info = {
+  // persona 1
+  'naoya': {
+    'field': p1,
+    'name': {
+      jp: ['藤堂 尚也'],
+      en: ['Toudou Naoya'],
+    },
+  },
+  'maki': {
+    'field': p1,
+    'name': {
+      jp: ['園村 麻希'],
+      en: ['Sonomura Maki'],
+    },
+  },
+  // persona 2
+  'tatsuya': {
+    'field': p2,
+    'name': {
+      jp: ['周防 達哉'],
+      en: ['Suou Tatsuya'],
+    },
+  },
+  'maya': {
+    'field': p2,
+    'name': {
+      jp: ['天野 舞耶'],
+      en: ['Amano Maya'],
+    },
+  },
   // persona 3
   'makoto_p3': {
     'field': p3,
