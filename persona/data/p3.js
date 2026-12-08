@@ -29,6 +29,8 @@ let p3 = {
         ],
       },
     },
+    // persona 4
+    // persona 5
     // persona 5 x
     'nagisa': {
       'names': {
@@ -80,6 +82,8 @@ let p3 = {
         ],
       },
     },
+    // persona 4
+    // persona 5
     // persona 5 x
     'nagisa': {
       'names': {
