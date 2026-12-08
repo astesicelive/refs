@@ -16,7 +16,7 @@ character_order.forEach((cur) => {
     let list = info[cur].name[lang];
     for (let i = 0; i < list.length; i++) {
       div.appendChild(document.createTextNode(list[i]));
-      if (i < list.length + 1) {
+      if (i + 1 < list.length) {
         div.appendChild(document.createElement('br'));
       };
     };
@@ -39,7 +39,7 @@ character_order.forEach((speaker) => {
     let label = info[speaker].name[lang];
     for (let i = 0; i < label.length; i++) {
       div.appendChild(document.createTextNode(label[i]));
-      if (i < label.length + 1) {
+      if (i + 1 < label.length) {
         div.appendChild(document.createElement('br'));
       };
     };
