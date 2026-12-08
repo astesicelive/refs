@@ -9,13 +9,17 @@ first_row.appendChild(first_row_cell);
 
 character_order.forEach((cur) => {
   let th = document.createElement('th');
-  let list = info[cur].name.jp;
-  for (let i = 0; i < list.length; i++) {
-    th.appendChild(document.createTextNode(list[i]));
-    if (i != list.length) {
-      th.appendChild(document.createElement('br'));
+  ['jp','en'].forEach((lang) => {
+    let div = document.createElement('div');
+    let list = info[cur].name[lang];
+    for (let i = 0; i < list.length; i++) {
+      div.appendChild(document.createTextNode(list[i]));
+      if (i != list.length) {
+        div.appendChild(document.createElement('br'));
+      };
     };
-  };
+    th.appendChild(div);
+  });
   first_row.appendChild(th);
 });
 table_container.appendChild(first_row);
