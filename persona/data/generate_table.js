@@ -22,8 +22,13 @@ character_order.forEach((speaker) => {
   
   let row = document.createElement('tr');
   let current = document.createElement('th');
-  let label = document.createTextNode(chara.name.jp);
-  current.appendChild(label);
+  let label = info[cur].name.jp;
+  for (let i = 0; i < label.length; i++) {
+    current.appendChild(document.createTextNode(label[i]));
+    if (i != label.length) {
+      current.appendChild(document.createElement('br'));
+    };
+  };
   row.appendChild(current);
   
   character_order.forEach((target) => {
@@ -35,15 +40,11 @@ character_order.forEach((speaker) => {
       if (speaker != target) {
         list = sel.jp;
       };
-      if (list.length > 1) {
-        for (let i = 0; i < list.length; i++) {
-          cur_cell.appendChild(document.createTextNode(list[i]));
-          if (i != list.length) {
-            cur_cell.appendChild(document.createElement('br'));
-          };
+      for (let i = 0; i < list.length; i++) {
+        cur_cell.appendChild(document.createTextNode(`${list[i] || ''}`));
+        if (i != list.length) {
+          cur_cell.appendChild(document.createElement('br'));
         };
-      } else {
-        cur_cell.appendChild(document.createTextNode(`${list[0] || ''}`));
       };
     } catch (e) {
       console.error(e);
