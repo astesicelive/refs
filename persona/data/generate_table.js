@@ -10,7 +10,20 @@ character_order.forEach((name) => {
   th.appendChild(txt);
   first_row.appendChild(th);
 });
-
 table_container.appendChild(first_row);
+
+character_order.forEach((speaker) => {
+  let row = document.createElement('tr');
+  let current = document.createElement('th');
+  let label = document.createTextNode(speaker);
+  current.appendChild(label);
+  character_order.forEach((target) => {
+    if (speaker == target) {
+      //
+    } else {
+      //
+    };
+  });
+});
 
 document.body.appendChild(table_container);
