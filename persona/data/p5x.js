@@ -1,58 +1,55 @@
 let p5x = {
   'nagisa': {
-    'p3': {
-      'makoto': {
-        'names': {
-          'jp': [
-            '理'
-          ],
-          'en': [
-            'Makoto'
-          ],
-        },
-        'sources': {
-          'jp': [
-            'バトンタッチ'
-          ],
-          'en': [
-            'Baton Pass'
-          ],
-        },
+    // persona 3
+    'makoto_p3': {
+      'names': {
+        'jp': [
+          '理'
+        ],
+        'en': [
+          'Makoto'
+        ],
       },
-      'yukari': {
-        'names': {
-          'jp': [
-            'ゆかり'
-          ],
-          'en': [
-            'Yukari'
-          ],
-        },
-        'sources': {
-          'jp': [
-            'バトンタッチ'
-          ],
-          'en': [
-            'Baton Pass'
-          ],
-        },
+      'sources': {
+        'jp': [
+          'バトンタッチ'
+        ],
+        'en': [
+          'Baton Pass'
+        ],
       },
     },
-    
-    'p5x': {
-      'nagisa': {
-        'names': [],
-        'sources': [],
+    'yukari': {
+      'names': {
+        'jp': [
+          'ゆかり'
+        ],
+        'en': [
+          'Yukari'
+        ],
       },
-      'lufel': {
-        'names': {
-          'jp': [],
-          'en': [],
-        },
-        'sources': {
-          'jp': [],
-          'en': [],
-        },
+      'sources': {
+        'jp': [
+          'バトンタッチ'
+        ],
+        'en': [
+          'Baton Pass'
+        ],
+      },
+    },
+    // persona 5 x
+    'nagisa': {
+      'names': [],
+      'sources': [],
+    },
+    'lufel': {
+      'names': {
+        'jp': [],
+        'en': [],
+      },
+      'sources': {
+        'jp': [],
+        'en': [],
       },
     },
   },
