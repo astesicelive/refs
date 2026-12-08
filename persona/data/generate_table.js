@@ -21,9 +21,9 @@ character_order.forEach((speaker) => {
     let cur_txt = '';
     console.log(game[speaker]);
     if (speaker == target) {
-      cur_txt = game[speaker].speaker.target.names[0] || '';
+      cur_txt = game[speaker][speaker][target].names[0] || '';
     } else {
-      cur_txt = game[speaker].speaker.target.names.en[0] || '';
+      cur_txt = game[speaker][speaker][target].names.en[0] || '';
     };
     let cur_cell = document.createElement('td');
     cur_cell.appendChild(cur_txt);
