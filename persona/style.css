@@ -1,0 +1,8 @@
+th, td {
+  width: 130px;
+  text-align: center;
+}
+th {
+  padding: 8px 0;
+  background-color: #c6e295;
+}
