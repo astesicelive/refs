@@ -9,6 +9,7 @@ first_row.appendChild(first_row_cell);
 
 character_order.forEach((cur) => {
   let th = document.createElement('th');
+  
   ['jp','en'].forEach((lang) => {
     let div = document.createElement('div');
     div.setAttribute('class', lang);
@@ -21,6 +22,7 @@ character_order.forEach((cur) => {
     };
     th.appendChild(div);
   });
+  
   first_row.appendChild(th);
 });
 table_container.appendChild(first_row);
@@ -30,13 +32,19 @@ character_order.forEach((speaker) => {
   
   let row = document.createElement('tr');
   let current = document.createElement('th');
-  let label = info[speaker].name.jp;
-  for (let i = 0; i < label.length; i++) {
-    current.appendChild(document.createTextNode(label[i]));
-    if (i != label.length) {
-      current.appendChild(document.createElement('br'));
+  
+  ['jp','en'].forEach((lang) => {
+    let div = document.createElement('div');
+    div.setAttribute('class', lang);
+    let label = info[speaker].name[lang];
+    for (let i = 0; i < label.length; i++) {
+      div.appendChild(document.createTextNode(label[i]));
+      if (i != label.length) {
+        div.appendChild(document.createElement('br'));
+      };
     };
-  };
+    current.appendChild(div);
+  });
   row.appendChild(current);
   
   character_order.forEach((target) => {
