@@ -8,12 +8,14 @@ let first_row_cell = document.createElement('th');
 first_row.appendChild(first_row_cell);
 
 character_order.forEach((cur) => {
+  let general = info[cur];
   let th = document.createElement('th');
+  th.setAttribute('class', `${general.game}__h`);
   
   ['jp','en'].forEach((lang) => {
     let div = document.createElement('div');
     div.setAttribute('class', lang);
-    let list = info[cur].name[lang];
+    let list = general.name[lang];
     for (let i = 0; i < list.length; i++) {
       div.appendChild(document.createTextNode(list[i]));
       if (i + 1 < list.length) {
@@ -32,11 +34,12 @@ character_order.forEach((speaker) => {
   
   let row = document.createElement('tr');
   let current = document.createElement('th');
+  current.setAttribute('class', `${chara.game}__v`);
   
   ['jp','en'].forEach((lang) => {
     let div = document.createElement('div');
     div.setAttribute('class', lang);
-    let label = info[speaker].name[lang];
+    let label = chara.name[lang];
     for (let i = 0; i < label.length; i++) {
       div.appendChild(document.createTextNode(label[i]));
       if (i + 1 < label.length) {
@@ -66,6 +69,7 @@ character_order.forEach((speaker) => {
       console.error(e);
       cur_cell.appendChild(document.createTextNode(''));
     };
+    cur_cell.setAttribute('class', `${chara.game}__v ${info[target].game}__h`);
     
     row.appendChild(cur_cell);
   });
