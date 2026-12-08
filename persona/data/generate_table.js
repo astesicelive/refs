@@ -38,7 +38,7 @@ character_order.forEach((speaker) => {
           };
         };
       } else {
-        cur_cell.appendChild(document.createTextNode(list[0]));
+        cur_cell.appendChild(document.createTextNode(`${list[0] || ''}`));
       };
     } catch (e) {
       console.error(e);
