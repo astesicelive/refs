@@ -72,3 +72,8 @@ tr:first-child th:first-of-type {
   color: #fff;
   cursor: pointer;
 }
+
+.container .buttons .active {
+  background-color: #2d4565;
+  color: #fff;
+}
