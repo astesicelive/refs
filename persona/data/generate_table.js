@@ -19,6 +19,7 @@ character_order.forEach((speaker) => {
   current.appendChild(label);
   character_order.forEach((target) => {
     let cur_txt = '';
+    console.log(game[speaker]);
     if (speaker == target) {
       cur_txt = game[speaker].speaker.target.names[0] || '';
     } else {
