@@ -29,3 +29,8 @@ tr:first-child th:first-of-type {
 .tabl {
   overflow-x: scroll;
 }
+
+.buttons {
+  display: grid;
+  grid-auto-flow: column;
+}
