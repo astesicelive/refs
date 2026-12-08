@@ -1,5 +1,5 @@
 th, td {
-  width: 130px;
+  min-width: 130px;
   text-align: center;
 }
 th {
