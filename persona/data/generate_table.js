@@ -22,7 +22,7 @@ character_order.forEach((speaker) => {
   
   let row = document.createElement('tr');
   let current = document.createElement('th');
-  let label = info[cur].name.jp;
+  let label = info[speaker].name.jp;
   for (let i = 0; i < label.length; i++) {
     current.appendChild(document.createTextNode(label[i]));
     if (i != label.length) {
