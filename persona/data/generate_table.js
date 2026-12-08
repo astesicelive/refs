@@ -30,6 +30,7 @@ character_order.forEach((speaker) => {
     
     current.appendChild(cur_cell);
   });
+  table_container.appendChild(current);
 });
 
 document.body.appendChild(table_container);
