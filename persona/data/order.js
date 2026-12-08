@@ -25,6 +25,7 @@ let info = {
   // persona 1
   'naoya': {
     'field': p1,
+    'game': 'p1',
     'name': {
       jp: ['藤堂 尚也'],
       en: ['Toudou Naoya'],
@@ -32,6 +33,7 @@ let info = {
   },
   'maki': {
     'field': p1,
+    'game': 'p1',
     'name': {
       jp: ['園村 麻希'],
       en: ['Sonomura Maki'],
@@ -40,6 +42,7 @@ let info = {
   // persona 2
   'tatsuya': {
     'field': p2,
+    'game': 'p2',
     'name': {
       jp: ['周防 達哉'],
       en: ['Suou Tatsuya'],
@@ -47,6 +50,7 @@ let info = {
   },
   'maya': {
     'field': p2,
+    'game': 'p2',
     'name': {
       jp: ['天野 舞耶'],
       en: ['Amano Maya'],
@@ -55,6 +59,7 @@ let info = {
   // persona 3
   'makoto_p3': {
     'field': p3,
+    'game': 'p3',
     'name': {
       jp: ['結城 理'],
       en: ['Yuuki Makoto'],
@@ -62,6 +67,7 @@ let info = {
   },
   'kotone_p3': {
     'field': p3,
+    'game': 'p3',
     'name': {
       jp: ['汐見 琴音'],
       en: ['Shiomi Kotone'],
@@ -69,6 +75,7 @@ let info = {
   },
   'yukari': {
     'field': p3,
+    'game': 'p3',
     'name': {
       jp: ['岳羽 ゆかり'],
       en: ['Takeba Yukari'],
@@ -76,6 +83,7 @@ let info = {
   },
   'junpei': {
     'field': p3,
+    'game': 'p3',
     'name': {
       jp: ['伊織 順平'],
       en: ['Iori Junpei'],
@@ -83,6 +91,7 @@ let info = {
   },
   'mitsuru': {
     'field': p3,
+    'game': 'p3',
     'name': {
       jp: ['桐条 美鶴'],
       en: ['Kirijo Mitsuru'],
@@ -90,6 +99,7 @@ let info = {
   },
   'akihiko': {
     'field': p3,
+    'game': 'p3',
     'name': {
       jp: ['真田 明彦'],
       en: ['Sanada Akihiko'],
@@ -98,6 +108,7 @@ let info = {
   // persona 4
   'yu': {
     'field': p4,
+    'game': 'p4',
     'name': {
       jp: ['鳴上 悠'],
       en: ['Narukami Yu'],
@@ -105,6 +116,7 @@ let info = {
   },
   'yosuke': {
     'field': p4,
+    'game': 'p4',
     'name': {
       jp: ['花村 陽介'],
       en: ['Hanamura Yosuke'],
@@ -113,6 +125,7 @@ let info = {
   // persona 5
   'ren': {
     'field': p5,
+    'game': 'p5',
     'name': {
       jp: ['雨宮 蓮', '(ジョーカー)'],
       en: ['Amamiya Ren', '(Joker)'],
@@ -120,6 +133,7 @@ let info = {
   },
   'morgana': {
     'field': p5,
+    'game': 'p5',
     'name': {
       jp: ['モルガナ', '(モナ)'],
       en: ['Morgana', '(Mona)'],
@@ -128,6 +142,7 @@ let info = {
   // persona 5 x
   'nagisa': {
     'field': p5x,
+    'game': 'p5x',
     'name': {
       jp: ['上城 渚', '(ワンダー)'],
       en: ['Kamishiro Nagisa', '(Wonder)'],
@@ -135,6 +150,7 @@ let info = {
   },
   'lufel': {
     'field': p5x,
+    'game': 'p5x',
     'name': {
       jp: ['ルフェル', '(キャトル)'],
       en: ['Lufel', '(Cattle)'],
@@ -142,6 +158,7 @@ let info = {
   },
   'motoha': {
     'field': p5x,
+    'game': 'p5x',
     'name': {
       jp: ['新井 素羽', '(クローザー)'],
       en: ['Arai Motoha', '(Closer)'],
@@ -149,6 +166,7 @@ let info = {
   },
   'shun': {
     'field': p5x,
+    'game': 'p5x',
     'name': {
       jp: ['加納 駿', '(ソイ)'],
       en: ['Kanou Shun', '(Soy)'],
@@ -156,6 +174,7 @@ let info = {
   },
   'riko': {
     'field': p5x,
+    'game': 'p5x',
     'name': {
       jp: ['多祢村 理子', '(ウィンド)'],
       en: ['Tanemura Riko', '(Wind)'],
@@ -163,6 +182,7 @@ let info = {
   },
   'shoki': {
     'field': p5x,
+    'game': 'p5x',
     'name': {
       jp: ['池波 星輝', '(ルーチェ)'],
       en: ['Ikenami Shouki', '(Luce)'],
