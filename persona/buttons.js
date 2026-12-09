@@ -17,7 +17,7 @@ window.addEventListener("DOMContentLoaded", function() {
   
   let button = document.querySelectorAll(`.language`);
   button.forEach((btn) => {
-    btn.addEventListener("click", function () {
+    btn.addEventListener('click', function() {
       document.querySelector(`#jp__button`).classList.toggle(`active`);
       document.querySelector(`#en__button`).classList.toggle(`active`);
       document.querySelector(`.tabl`).classList.toggle(`en`);
@@ -30,5 +30,14 @@ window.addEventListener("DOMContentLoaded", function() {
         localStorage.setItem(`lang`, `jp`);
       };
     });
+  });
+  
+  let game_button = document.querySelectorAll(`.horizontal, .vertical`);
+  game_button.forEach((btn) => {
+    btn.addEventListener('click', function() {
+      let c = btn.getAttribute(`id`);
+      btn.classList.toggle(`active`);
+      document.querySelector(`.tabl`).classList.toggle(c);
+    };)
   });
 });
