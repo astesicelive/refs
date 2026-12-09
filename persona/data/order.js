@@ -188,5 +188,21 @@ let info = {
       en: ['Ikenami Shoki', '(Luce)'],
     },
   },
+  'merope': {
+    'field': p5x,
+    'game': 'p5x',
+    'name': {
+      jp: ['メロぺ'],
+      en: ['Merope'],
+    },
+  },
+  'narumi': {
+    'field': p5x,
+    'game': 'p5x',
+    'name': {
+      jp: ['梨本 成瑠海'],
+      en: ['Nashimoto Narumi'],
+    },
+  },
 };
 
