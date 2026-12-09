@@ -203,6 +203,67 @@ let p5x = {
     //
   },
   //
+  'lufel': {
+    'lufel': {
+      'names': ['ワシ'],
+      'sources': ['時の狭間にある城 - 不気味な城'],
+    },
+    // persona 1
+    // persona 2
+    // persona 3
+    // persona 4
+    // persona 5
+    // persona 5 x
+    //
+    'nagisa': {
+      'names': {
+        'jp': ['ワンダー'],
+        'en': ['Wonder'],
+      },
+      'sources': {
+        'jp': ['時の狭間にある城 - 不気味な城'],
+        'en': [],
+      },
+    },
+    //
+  },
+  //
+  'motoha': {
+    'motoha': {
+      'names': ['あたし'],
+      'sources': ['時の狭間にある城 - 不気味な城'],
+    },
+    // persona 1
+    // persona 2
+    // persona 3
+    // persona 4
+    // persona 5
+    // persona 5 x
+    //
+    'lufel': {
+      'names': {
+        'jp': ['ルフェル'],
+        'en': ['Lufel'],
+      },
+      'sources': {
+        'jp': ['時の狭間にある城 - 不気味な城'],
+        'en': [],
+      },
+    },
+    //
+    'tomoko': {
+      'names': {
+        'jp': ['朋子'],
+        'en': ['Tomoko'],
+      },
+      'sources': {
+        'jp': ['時の狭間にある城 - 不気味な城'],
+        'en': [],
+      },
+    },
+    //
+  },
+  //
   'merope': {
     'merope': {
       'names': ['私め'],
@@ -241,8 +302,8 @@ let p5x = {
   //
   'narumi': {
     'narumi': {
-      'names': [''],
-      'sources': ['欲望の偶像 - 第2話'],
+      'names': [],
+      'sources': [],
     },
     // persona 1
     // persona 2
