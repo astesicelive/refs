@@ -63,7 +63,7 @@ character_order.forEach((speaker) => {
           list = sel[lang];
         };
         for (let i = 0; i < list.length; i++) {
-          div.appendChild(document.createTextNode(`${list[i] || ''}`));
+          div.appendChild(document.createTextNode(`・ ${list[i] || ''}`));
           if (i + 1 < list.length) {
             div.appendChild(document.createElement('br'));
           };
