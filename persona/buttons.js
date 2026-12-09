@@ -26,12 +26,6 @@ window.addEventListener("DOMContentLoaded", function() {
     });
   });
 
-  /*let game_list = ['1', '2', '3', '4', '5', '5x'];
-  let vh_arr = [];
-  game_list.forEach((t) => {
-    vh_arr.push(`p${t}__v`, `p${t}__h`);
-  });*/
-
   let game_button = document.querySelectorAll(`.horizontal, .vertical`);
 
   game_button.forEach((c) => {

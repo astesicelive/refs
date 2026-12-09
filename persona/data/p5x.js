@@ -189,8 +189,18 @@ let p5x = {
     // persona 3
     // persona 4
     // persona 5
-    // persona 5 x
+    'morgana': {
+      'names': {
+        'jp': ['モナ'],
+        'en': ['Mona'],
+      },
+      'sources': {
+        'jp': ['時の狭間にある城 - 親友のために'],
+        'en': [],
+      },
+    },
     //
+    // persona 5 x
     'nagisa': {
       'names': {
         'jp': ['ワンダー'],
@@ -236,6 +246,17 @@ let p5x = {
       },
     },
     //
+    'ann': {
+      'names': {
+        'jp': ['パンサー'],
+        'en': ['Panther'],
+      },
+      'sources': {
+        'jp': ['時の狭間にある城 - 親友のために'],
+        'en': [],
+      },
+    },
+    //
     // persona 5 x
     'nagisa': {
       'names': {
@@ -250,11 +271,11 @@ let p5x = {
     //
     'lufel': {
       'names': {
-        'jp': ['ルフェル'],
-        'en': ['Lufel'],
+        'jp': ['ルフェル', 'キャトル'],
+        'en': ['Lufel', 'Cattle'],
       },
       'sources': {
-        'jp': ['時の狭間にある城 - 不気味な城'],
+        'jp': ['時の狭間にある城 - 不気味な城', '時の狭間にある城 - 親友のために'],
         'en': [],
       },
     },

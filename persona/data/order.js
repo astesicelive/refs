@@ -19,6 +19,8 @@ let character_order = [
   'ren',
   'morgana',
   'ryuji',
+  'ann',
+  'shiho',
   //
   'nagisa',
   'lufel',
@@ -156,6 +158,22 @@ let info = {
     'name': {
       jp: ['坂本 竜司', '(スカル)'],
       en: ['Sakamoto Ryuji', '(Skull)'],
+    },
+  },
+  'ann': {
+    'field': p5,
+    'game': 'p5',
+    'name': {
+      jp: ['高巻 杏', '(パンサー)'],
+      en: ['Takamaki Ann', '(Panther)'],
+    },
+  },
+  'shiho': {
+    'field': p5,
+    'game': 'p5',
+    'name': {
+      jp: ['鈴井 志帆'],
+      en: ['Suzui Shiho'],
     },
   },
   // persona 5 x
