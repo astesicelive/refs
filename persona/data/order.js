@@ -169,7 +169,7 @@ let info = {
     'game': 'p5x',
     'name': {
       jp: ['加納 駿', '(ソイ)'],
-      en: ['Kanou Shun', '(Soy)'],
+      en: ['Kano Shun', '(Soy)'],
     },
   },
   'riko': {
@@ -185,7 +185,7 @@ let info = {
     'game': 'p5x',
     'name': {
       jp: ['池波 星輝', '(ルーチェ)'],
-      en: ['Ikenami Shouki', '(Luce)'],
+      en: ['Ikenami Shoki', '(Luce)'],
     },
   },
 };
