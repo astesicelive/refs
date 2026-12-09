@@ -191,7 +191,7 @@ let info = {
       en: ['Ikenami Shoki', '(Luce)'],
     },
   },
-  'shoki': {
+  'aran': {
     'field': p5x,
     'game': 'p5x',
     'name': {
