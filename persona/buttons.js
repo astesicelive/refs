@@ -38,7 +38,7 @@ window.addEventListener("DOMContentLoaded", function() {
     vh_arr.push(`p${t}__v`, `p${t}__h`);
   });
   vh_arr.forEach((t) => {
-    local loc_class = localStorage.getItem(t);
+    let loc_class = localStorage.getItem(t);
     if (loc_class == t) {
       document.querySelector(`.tabl`).classList.add(t);
     };
