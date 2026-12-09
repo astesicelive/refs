@@ -38,6 +38,6 @@ window.addEventListener("DOMContentLoaded", function() {
       let c = btn.getAttribute(`id`);
       btn.classList.toggle(`active`);
       document.querySelector(`.tabl`).classList.toggle(c);
-    };)
+    });
   });
 });
