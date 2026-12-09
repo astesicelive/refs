@@ -96,7 +96,7 @@ tr:first-child th:first-of-type {
 .tabl:not(.p5__h) .p5__h, 
 .tabl:not(.p5__v) .p5__v, 
 .tabl:not(.p5x__h) .p5x__h, 
-.tabl:not(.p5x__v) .p5x__v, {
+.tabl:not(.p5x__v) .p5x__v {
   display: none;
 }
 
