@@ -41,7 +41,7 @@ tr:first-child th:first-of-type {
   border: 2px dashed black;
   border-radius: 12px;
   margin: 16px;
-  background: #aec9c94f;
+  background: #cfb1c54f;
 }
 
 .container .header {
@@ -66,22 +66,41 @@ tr:first-child th:first-of-type {
 
 .buttons .button {
   padding: 8px 16px;
-}
-
-.button {
-  border: 1px solid #000;
   border-radius: 50px;
+  border-width: 1px;
+  border-style: solid;
+}
+.buttons .button.active {
+  color: #fff;
 }
 
-.button:hover {
-  background-color: #2d4565;
+.buttons .button:hover {
   color: #fff;
   cursor: pointer;
 }
 
-.container .buttons .active {
-  background-color: #2d4565;
-  color: #fff;
+.buttons .button.language {
+  border-color: #4e2d65;
+}
+.buttons .button.language:hover,
+.buttons .button.language.active {
+  background-color: #4e2d65;
+}
+
+.buttons .button.horizontal {
+  border-color: #314f77;
+}
+.buttons .button.horizontal:hover,
+.buttons .button.horizontal.active {
+  background-color: #314f77;
+}
+
+.buttons .button.vertical {
+  border-color: #306a24;
+}
+.buttons .button.vertical:hover,
+.buttons .button.vertical.active {
+  background-color: #306a24;
 }
 
 .tabl.jp .en,
