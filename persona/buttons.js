@@ -31,13 +31,31 @@ window.addEventListener("DOMContentLoaded", function() {
       };
     });
   });
+
+  let game_list = ['1', '2', '3', '4', '5', '5x'];
+  let vh_arr = [];
+  game_list.forEach((t) => {
+    vh_arr.push(`p${t}__v`, `p${t}__h`);
+  });
+  vh_arr.forEach((t) => {
+    local loc_class = localStorage.getItem(t);
+    if (loc_class == t) {
+      document.querySelector(`.tabl`).classList.add(t);
+    };
+  });
   
   let game_button = document.querySelectorAll(`.horizontal, .vertical`);
   game_button.forEach((btn) => {
     btn.addEventListener('click', function() {
       let c = btn.getAttribute(`id`);
       btn.classList.toggle(`active`);
-      document.querySelector(`.tabl`).classList.toggle(c);
+      let t = document.querySelector(`.tabl`).classList;
+      t.toggle(c);
+      if (t.contains(c)) {
+        localStorage.setItem(c, c);
+      } else {
+        localStorage.setItem(c, '');
+      };
     });
   });
 });
