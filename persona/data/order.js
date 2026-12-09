@@ -18,7 +18,10 @@ let character_order = [
   'motoha',
   'shun',
   'riko',
-  'shoki'
+  'shoki',
+  'aran',
+  'merope',
+  'narumi'
 ];
 
 let info = {
@@ -186,6 +189,14 @@ let info = {
     'name': {
       jp: ['池波 星輝', '(ルーチェ)'],
       en: ['Ikenami Shoki', '(Luce)'],
+    },
+  },
+  'shoki': {
+    'field': p5x,
+    'game': 'p5x',
+    'name': {
+      jp: ['平野亜蘭', '(アンリ)'],
+      en: ['Hirano Aran', '(Anri)'],
     },
   },
   'merope': {
