@@ -196,7 +196,7 @@ let p5x = {
         'en': ['Merope'],
       },
       'sources': {
-        'jp': ['欲望の偶像 - 第2話'],
+        'jp': ['欲望の偶像 - 第6話'],
         'en': [''],
       },
     },
@@ -217,14 +217,51 @@ let p5x = {
     //
     'nagisa': {
       'names': {
-        'jp': [],
-        'en': ['Kamishiro Nagisa'],
+        'jp': ['上城 渚様'],
+        'en': ['Kamishiro Nagisa-sama'],
       },
       'sources': {
-        'jp': [],
-        'en': ['欲望の偶像 - 第2話'],
+        'jp': ['欲望の偶像 - 第2話'],
+        'en': [],
+      },
+    },
+    //
+    'narumi': {
+      'names': {
+        'jp': ['ナルル'],
+        'en': ['Naruru'],
+      },
+      'sources': {
+        'jp': ['欲望の偶像 - 第6話'],
+        'en': [],
       },
     },
     //
   },
+  //
+  'narumi': {
+    'narumi': {
+      'names': [''],
+      'sources': ['欲望の偶像 - 第2話'],
+    },
+    // persona 1
+    // persona 2
+    // persona 3
+    // persona 4
+    // persona 5
+    // persona 5 x
+    //
+    'merope': {
+      'names': {
+        'jp': ['メロぺちゃん'],
+        'en': ['Merope-chan'],
+      },
+      'sources': {
+        'jp': ['欲望の偶像 - 第6話'],
+        'en': [],
+      },
+    },
+    //
+  },
+  //
 }
