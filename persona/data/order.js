@@ -211,7 +211,7 @@ let info = {
     'field': p5x,
     'game': 'p5x',
     'name': {
-      jp: ['平野亜蘭', '(アンリ)'],
+      jp: ['平野 亜蘭', '(アンリ)'],
       en: ['Hirano Aran', '(Anri)'],
     },
   },

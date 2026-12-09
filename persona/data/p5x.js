@@ -87,6 +87,17 @@ let p5x = {
       },
     },
     //
+    'ryuji': {
+      'names': {
+        'jp': ['スカル'],
+        'en': ['Skull'],
+      },
+      'sources': {
+        'jp': ['時の狭間にある城 - 走り出せ'],
+        'en': [],
+      },
+    },
+    //
     // persona 5 x
     'lufel': {
       'names': {
