@@ -1,18 +1,25 @@
 let character_order = [
+  //
   'naoya',
   'maki',
+  //
   'tatsuya',
   'maya',
+  //
   'makoto_p3',
   'kotone_p3',
   'yukari',
   'junpei',
   'mitsuru',
   'akihiko',
+  //
   'yu',
   'yosuke',
+  //
   'ren',
   'morgana',
+  'ryuji',
+  //
   'nagisa',
   'lufel',
   'motoha',
@@ -141,6 +148,14 @@ let info = {
     'name': {
       jp: ['モルガナ', '(モナ)'],
       en: ['Morgana', '(Mona)'],
+    },
+  },
+  'ryuji': {
+    'field': p5,
+    'game': 'p5',
+    'name': {
+      jp: ['坂本 竜司', '(スカル)'],
+      en: ['Sakamoto Ryuji', '(Skull)'],
     },
   },
   // persona 5 x

@@ -87,17 +87,17 @@ tr:first-child th:first-of-type {
 .tabl.jp .en,
 .tabl.en .jp,
 .tabl:not(.p1__h) .p1__h, 
-.tabl:not(.p1__v) .p1__v, 
+.tabl:not(.p1__v) tr:has(th.p1__v),
 .tabl:not(.p2__h) .p2__h, 
-.tabl:not(.p2__v) .p2__v, 
+.tabl:not(.p2__v) tr:has(th.p2__v),
 .tabl:not(.p3__h) .p3__h, 
-.tabl:not(.p3__v) .p3__v, 
+.tabl:not(.p3__v) tr:has(th.p3__v),
 .tabl:not(.p4__h) .p4__h, 
-.tabl:not(.p4__v) .p4__v, 
+.tabl:not(.p4__v) tr:has(th.p4__v),
 .tabl:not(.p5__h) .p5__h, 
-.tabl:not(.p5__v) .p5__v, 
-.tabl:not(.p5x__h) .p5x__h, 
-.tabl:not(.p5x__v) .p5x__v {
+.tabl:not(.p5__v) tr:has(th.p5__v),
+.tabl:not(.p5x__h) .p5x__h,
+.tabl:not(.p5x__v) tr:has(th.p5x__v) {
   display: none;
 }
 

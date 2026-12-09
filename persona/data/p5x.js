@@ -9,127 +9,92 @@ let p5x = {
     // persona 3
     'makoto_p3': {
       'names': {
-        'jp': [
-          '理'
-        ],
-        'en': [
-          'Makoto'
-        ],
+        'jp': ['理'],
+        'en': ['Makoto'],
       },
       'sources': {
-        'jp': [
-          'バトンタッチ'
-        ],
-        'en': [
-          'Baton Pass'
-        ],
+        'jp': ['バトンタッチ'],
+        'en': ['Baton Pass'],
       },
     },
     //
     'kotone_p3': {
       'names': {
-        'jp': [
-          '琴音'
-        ],
-        'en': [
-          'Kotone'
-        ],
+        'jp': ['琴音'],
+        'en': ['Kotone'],
       },
       'sources': {
-        'jp': [
-          'バトンタッチ'
-        ],
-        'en': [
-          'Baton Pass'
-        ],
+        'jp': ['バトンタッチ'],
+        'en': ['Baton Pass'],
       },
     },
     //
     'yukari': {
       'names': {
-        'jp': [
-          'ゆかり'
-        ],
-        'en': [
-          'Yukari'
-        ],
+        'jp': ['ゆかり'],
+        'en': ['Yukari'],
       },
       'sources': {
-        'jp': [
-          'バトンタッチ'
-        ],
-        'en': [
-          'Baton Pass'
-        ],
+        'jp': ['バトンタッチ'],
+        'en': ['Baton Pass'],
       },
     },
     //
     'junpei': {
       'names': {
-        'jp': [
-          '順平'
-        ],
-        'en': [
-          'Junpei'
-        ],
+        'jp': ['順平'],
+        'en': ['Junpei'],
       },
       'sources': {
-        'jp': [
-          'バトンタッチ'
-        ],
-        'en': [
-          'Baton Pass'
-        ],
+        'jp': ['バトンタッチ'],
+        'en': ['Baton Pass'],
       },
     },
     //
     'mitsuru': {
       'names': {
-        'jp': [
-          '桐条先輩'
-        ],
-        'en': [
-          'Kirijo-senpai'
-        ],
+        'jp': ['桐条先輩'],
+        'en': ['Kirijo-senpai'],
       },
       'sources': {
-        'jp': [
-          'バトンタッチ'
-        ],
-        'en': [
-          'Baton Pass'
-        ],
+        'jp': ['バトンタッチ'],
+        'en': ['Baton Pass'],
       },
     },
     //
     'akihiko': {
       'names': {
-        'jp': [
-          '真田先輩'
-        ],
-        'en': [
-          'Sanada-senpai'
-        ],
+        'jp': ['真田先輩'],
+        'en': ['Sanada-senpai'],
       },
       'sources': {
         'jp': [
           'バトンタッチ'
         ],
-        'en': [
-          'Baton Pass'
-        ],
+        'en': ['Baton Pass'],
       },
     },
     // persona 4
     // persona 5
+    'morgana': {
+      'names': {
+        'jp': ['モナ'],
+        'en': ['Mona'],
+      },
+      'sources': {
+        'jp': ['時の狭間にある城 - 思いがけない出会い'],
+        'en': [],
+      },
+    },
+    //
     // persona 5 x
     'lufel': {
       'names': {
-        'jp': [],
-        'en': [],
+        'jp': ['キャトル'],
+        'en': ['Cattle'],
       },
       'sources': {
-        'jp': [],
+        'jp': ['時の狭間にある城 - 思いがけない出会い'],
         'en': [],
       },
     },
@@ -148,7 +113,7 @@ let p5x = {
       'sources': {
         'jp': [
           '白球が弧を描く日 - 第1話',
-          'バトンタッチ'
+          'バトンタッチ, 時の狭間にある城 - 思いがけない出会い'
         ],
         'en': [
           '',
@@ -226,6 +191,17 @@ let p5x = {
       },
     },
     //
+    'motoha': {
+      'names': {
+        'jp': ['クローザー'],
+        'en': ['Closer'],
+      },
+      'sources': {
+        'jp': ['時の狭間にある城 - 思いがけない出会い'],
+        'en': [],
+      },
+    },
+    //
   },
   //
   'motoha': {
@@ -238,7 +214,28 @@ let p5x = {
     // persona 3
     // persona 4
     // persona 5
+    'ryuji': {
+      'names': {
+        'jp': ['スカル'],
+        'en': ['Skull'],
+      },
+      'sources': {
+        'jp': ['時の狭間にある城 - 思いがけない出会い'],
+        'en': [],
+      },
+    },
+    //
     // persona 5 x
+    'nagisa': {
+      'names': {
+        'jp': ['ワンダー'],
+        'en': ['Wonder'],
+      },
+      'sources': {
+        'jp': ['時の狭間にある城 - 思いがけない出会い'],
+        'en': [],
+      },
+    },
     //
     'lufel': {
       'names': {
