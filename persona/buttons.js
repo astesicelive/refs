@@ -3,16 +3,10 @@ window.addEventListener("DOMContentLoaded", function() {
   
   if (current_lang == 'en') {
     document.querySelector(`.tabl`).classList.add(`en`);
-    document.querySelector(`.tabl`).classList.remove(`jp`);
-    
     document.querySelector(`#en__button`).classList.add(`active`);
-    document.querySelector(`#jp__button`).classList.remove(`active`);
   } else {
     document.querySelector(`.tabl`).classList.add(`jp`);
-    document.querySelector(`.tabl`).classList.remove(`en`);
-    
     document.querySelector(`#jp__button`).classList.add(`active`);
-    document.querySelector(`#en__button`).classList.remove(`active`);
   };
   
   let button = document.querySelectorAll(`.language`);
@@ -41,6 +35,7 @@ window.addEventListener("DOMContentLoaded", function() {
     let loc_class = localStorage.getItem(t);
     if (loc_class == t) {
       document.querySelector(`.tabl`).classList.add(t);
+      document.querySelector(`#${t}`).classList.add(`active`);
     };
   });
   
