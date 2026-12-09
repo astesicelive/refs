@@ -34,7 +34,8 @@ window.addEventListener("DOMContentLoaded", function() {
 
   let game_button = document.querySelectorAll(`.horizontal, .vertical`);
 
-  game_button.forEach((t) => {
+  game_button.forEach((c) => {
+    let t = c.getAttribute(`id`);
     let loc_class = localStorage.getItem(t);
     if (loc_class == t) {
       document.querySelector(`.tabl`).classList.add(t);
