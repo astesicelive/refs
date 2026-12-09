@@ -53,22 +53,27 @@ character_order.forEach((speaker) => {
   character_order.forEach((target) => {
     let cur_txt = '';
     let cur_cell = document.createElement('td');
-    try {
-      let sel = chara['field'][speaker][target].names;
-      let list = sel;
-      if (speaker != target) {
-        list = sel.jp;
-      };
-      for (let i = 0; i < list.length; i++) {
-        cur_cell.appendChild(document.createTextNode(`${list[i] || ''}`));
-        if (i + 1 < list.length) {
-          cur_cell.appendChild(document.createElement('br'));
+    ['jp','en'].forEach((lang) => {
+      let div = document.createElement(`div`);
+      div.setAttribute('class', lang);
+      try {
+        let sel = chara['field'][speaker][target].names;
+        let list = sel;
+        if (speaker != target) {
+          list = sel[lang];
         };
+        for (let i = 0; i < list.length; i++) {
+          div.appendChild(document.createTextNode(`${list[i] || ''}`));
+          if (i + 1 < list.length) {
+            div.appendChild(document.createElement('br'));
+          };
+        };
+      } catch (e) {
+        //console.error(e);
+        div.appendChild(document.createTextNode(''));
       };
-    } catch (e) {
-      //console.error(e);
-      cur_cell.appendChild(document.createTextNode(''));
-    };
+      cur_cell.appendChild(div);
+    });
     cur_cell.setAttribute('class', `${chara.game}__v ${info[target].game}__h`);
     
     row.appendChild(cur_cell);
