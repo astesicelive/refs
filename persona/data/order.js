@@ -212,8 +212,8 @@ let info = {
     'field': p5x,
     'game': 'p5x',
     'name': {
-      jp: ['野毛 朋子'],
-      en: ['Noge Tomoko'],
+      jp: ['野毛 朋子', '(モコ)'],
+      en: ['Noge Tomoko', '(Moko)'],
     },
   },
   'narumi': {
