@@ -66,7 +66,7 @@ character_order.forEach((speaker) => {
         };
       };
     } catch (e) {
-      console.error(e);
+      //console.error(e);
       cur_cell.appendChild(document.createTextNode(''));
     };
     cur_cell.setAttribute('class', `${chara.game}__v ${info[target].game}__h`);
