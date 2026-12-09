@@ -21,6 +21,7 @@ let character_order = [
   'shoki',
   'aran',
   'merope',
+  'tomoko',
   'narumi'
 ];
 
@@ -205,6 +206,14 @@ let info = {
     'name': {
       jp: ['メロぺ'],
       en: ['Merope'],
+    },
+  },
+  'tomoko': {
+    'field': p5x,
+    'game': 'p5x',
+    'name': {
+      jp: ['野毛 朋子'],
+      en: ['Noge Tomoko'],
     },
   },
   'narumi': {
