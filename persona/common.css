@@ -33,6 +33,7 @@ tr:first-child th:first-of-type {
 
 .tabl {
   overflow-x: scroll;
+  max-height: 95vh;
 }
 
 .container {
