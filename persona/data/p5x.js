@@ -101,12 +101,12 @@ let p5x = {
     // persona 5 x
     'lufel': {
       'names': {
-        'jp': ['キャトル'],
-        'en': ['Cattle'],
+        'jp': ['ルフェル', 'キャトル'],
+        'en': ['Lufel', 'Cattle'],
       },
       'sources': {
-        'jp': ['時の狭間にある城 - 思いがけない出会い'],
-        'en': [],
+        'jp': ['欲望の目覚め - もうひとりの『自分』', '夢の跡 - パレスの入り口'],
+        'en': ['', ''],
       },
     },
     //
@@ -177,6 +177,28 @@ let p5x = {
       },
     },
     //
+    'kiyoshi': {
+      'names': {
+        'jp': ['黒谷', 'キー'],
+        'en': ['Kurotani', 'Key'],
+      },
+      'sources': {
+        'jp': ['アビススポット - 1', 'バトンタッチ'],
+        'en': ['Abyss Zone - 1', 'Baton Pass'],
+      },
+    },
+    //
+    'haruna': {
+      'names': {
+        'jp': ['陽菜', 'リドル', '黎明の開拓者'],
+        'en': ['Haruna', 'Riddle'],
+      },
+      'sources': {
+        'jp': ['アビススポット - 1', 'バトンタッチ', 'アビススポット - 1',],
+        'en': ['Abyss Zone - 1', 'Baton Pass', 'Abyss Zone - 1'],
+      },
+    },
+    //
   },
   //
   'lufel': {
@@ -203,12 +225,12 @@ let p5x = {
     // persona 5 x
     'nagisa': {
       'names': {
-        'jp': ['ワンダー'],
-        'en': ['Wonder'],
+        'jp': ['渚', 'ワンダー'],
+        'en': ['Nagisa', 'Wonder'],
       },
       'sources': {
-        'jp': ['時の狭間にある城 - 不気味な城'],
-        'en': [],
+        'jp': ['', '夢の跡 - パレスの入り口'],
+        'en': ['', ''],
       },
     },
     //
@@ -260,11 +282,11 @@ let p5x = {
     // persona 5 x
     'nagisa': {
       'names': {
-        'jp': ['ワンダー'],
-        'en': ['Wonder'],
+        'jp': ['ワンダー', '上城君'],
+        'en': ['Wonder', 'Kamishiro-kun'],
       },
       'sources': {
-        'jp': ['時の狭間にある城 - 思いがけない出会い'],
+        'jp': ['時の狭間にある城 - 思いがけない出会い', '夢の跡 - 磨我痛神'],
         'en': [],
       },
     },
@@ -286,7 +308,7 @@ let p5x = {
         'en': ['Tomoko'],
       },
       'sources': {
-        'jp': ['時の狭間にある城 - 不気味な城'],
+        'jp': ['夢の跡 - 磨我痛神'],
         'en': [],
       },
     },
@@ -307,11 +329,11 @@ let p5x = {
     //
     'nagisa': {
       'names': {
-        'jp': ['上城 渚様'],
-        'en': ['Kamishiro Nagisa-sama'],
+        'jp': ['上城様', '上城 渚様'],
+        'en': ['Kamishiro-sama', 'Kamishiro Nagisa-sama'],
       },
       'sources': {
-        'jp': ['欲望の偶像 - 第2話'],
+        'jp': ['夢の跡 - パレスの入り口', '欲望の偶像 - 第2話'],
         'en': [],
       },
     },
@@ -324,6 +346,111 @@ let p5x = {
       'sources': {
         'jp': ['欲望の偶像 - 第6話'],
         'en': [],
+      },
+    },
+    //
+  },
+  //
+  'tomoko': {
+    'tomoko': {
+      'names': [],
+      'sources': [],
+    },
+    // persona 1
+    // persona 2
+    // persona 3
+    // persona 4
+    // persona 5
+    // persona 5 x
+    'nagisa': {
+      'names': {
+        'jp': [],
+        'en': [],
+      },
+      'sources': {
+        'jp': [],
+        'en': [],
+      },
+    },
+    //
+    'motoha': {
+      'names': {
+        'jp': ['素羽'],
+        'en': ['Motoha'],
+      },
+      'sources': {
+        'jp': ['夢の跡 - 磨我痛神'],
+        'en': [],
+      },
+    },
+    //
+  },
+  //
+  'kiyoshi': {
+    'kiyoshi': {
+      'names': ['オレ'],
+      'sources': ['アビススポット - 1'],
+    },
+    // persona 1
+    // persona 2
+    // persona 3
+    // persona 4
+    // persona 5
+    // persona 5 x
+    'nagisa': {
+      'names': {
+        'jp': ['上城さん'],
+        'en': ['Kamishiro-san'],
+      },
+      'sources': {
+        'jp': ['アビススポット - 1'],
+        'en': ['Abyss Zone - 1'],
+      },
+    },
+    //
+    'haruna': {
+      'names': {
+        'jp': ['陽菜さん', '黎明の開拓者'],
+        'en': ['Haruna-san'],
+      },
+      'sources': {
+        'jp': ['アビススポット - 1', 'アビススポット - 1'],
+        'en': ['Abyss Zone - 1', 'Abyss Zone - 1'],
+      },
+    },
+    //
+  },
+  //
+  'haruna': {
+    'haruna': {
+      'names': ['はるな'],
+      'sources': ['Abyss Zone - 1'],
+    },
+    // persona 1
+    // persona 2
+    // persona 3
+    // persona 4
+    // persona 5
+    // persona 5 x
+    'nagisa': {
+      'names': {
+        'jp': ['渚お兄ちゃん'],
+        'en': ['Nagisa-onii-chan'],
+      },
+      'sources': {
+        'jp': ['アビススポット - 1'],
+        'en': ['Abyss Zone - 1'],
+      },
+    },
+    //
+    'kiyoshi': {
+      'names': {
+        'jp': ['清お兄ちゃん'],
+        'en': ['Kiyoshi-onii-chan'],
+      },
+      'sources': {
+        'jp': ['アビススポット - 1'],
+        'en': ['Abyss Zone - 1'],
       },
     },
     //

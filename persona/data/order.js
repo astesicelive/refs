@@ -31,6 +31,8 @@ let character_order = [
   'aran',
   'merope',
   'tomoko',
+  'kiyoshi',
+  'haruna',
   'narumi'
 ];
 
@@ -247,6 +249,22 @@ let info = {
     'name': {
       jp: ['野毛 朋子', '(モコ)'],
       en: ['Noge Tomoko', '(Moko)'],
+    },
+  },
+  'kiyoshi': {
+    'field': p5x,
+    'game': 'p5x',
+    'name': {
+      jp: ['黒谷 清', '(キー)'],
+      en: ['Kurotani Kiyoshi', '(Key)'],
+    },
+  },
+  'haruna': {
+    'field': p5x,
+    'game': 'p5x',
+    'name': {
+      jp: ['西森 陽菜', '(リドル)'],
+      en: ['Nishimori Haruna', '(Riddle)'],
     },
   },
   'narumi': {
